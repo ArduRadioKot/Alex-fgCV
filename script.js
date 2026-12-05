@@ -3,19 +3,19 @@
 
   const I18N = {
     'meta.title': {
-      ru: 'Александр – Developer & Engineer',
-      en: 'Alexander – Developer & Engineer'
+      ru: 'Александр, Developer & Engineer',
+      en: 'Alexander, Developer & Engineer'
     },
     'meta.description': {
-      ru: 'Александр – разработчик и инженер: embedded, робототехника, компьютерное зрение, AI, web и IoT.',
-      en: 'Alexander – developer and engineer: embedded systems, robotics, computer vision, AI, web, and IoT.'
+      ru: 'Александр, разработчик и инженер: embedded, робототехника, компьютерное зрение, AI, web и IoT.',
+      en: 'Alexander, developer and engineer: embedded systems, robotics, computer vision, AI, web, and IoT.'
     },
     'meta.ogDescription': {
       ru: 'Личное портфолио и резюме: FrogeeSoft/S.I.T, embedded, робототехника, компьютерное зрение, AI, web и IoT.',
       en: 'Personal portfolio and résumé: FrogeeSoft/S.I.T, embedded systems, robotics, computer vision, AI, web, and IoT.'
     },
     'a11y.skip': { ru: 'Перейти к содержимому', en: 'Skip to content' },
-    'brand.home': { ru: 'FrogeeSoft – на главную', en: 'FrogeeSoft – back to top' },
+    'brand.home': { ru: 'FrogeeSoft, на главную', en: 'FrogeeSoft, back to top' },
     'nav.primary': { ru: 'Основная навигация', en: 'Primary' },
     'nav.menu': { ru: 'Меню', en: 'Menu' },
     'nav.about': { ru: 'Обо мне', en: 'About' },
@@ -31,8 +31,8 @@
     'menu.open': { ru: 'Открыть меню', en: 'Open menu' },
     'menu.close': { ru: 'Закрыть меню', en: 'Close menu' },
     'hero.title': {
-      ru: 'Привет, я <span>Александр.</span>',
-      en: 'Hi, I\u2019m <span>Alexander.</span>'
+      ru: 'Привет, я <span>Александр</span>',
+      en: 'Hi, I\u2019m <span>Alexander</span>'
     },
     'hero.lead': {
       ru: '<strong>FullStack и embedded-разработчик,</strong> основатель <a href="https://frogeesoft.ru" rel="noreferrer" target="_blank">FrogeeSoft</a>, молодой учёный, студент Научно-технологического университета «Сириус». Работаю с робототехникой, embedded-системами, компьютерным зрением и fullstack-продуктами.',
@@ -106,12 +106,11 @@
       ru: 'Результат компьютерного зрения: обнаруженные трещины выделены рамками',
       en: 'Computer-vision result: detected cracks outlined with boxes'
     },
-    'project.mopsTitle': { ru: 'МОПС – мониторинг сооружений', en: 'MOPS – structure monitoring' },
+    'project.mopsTitle': { ru: 'МОПС: мониторинг сооружений', en: 'MOPS: structure monitoring' },
     'project.mopsText': {
-      ru: 'Система, созданная при поддержке ГК\u00A0«Геоскан»: дрон собирает фотографии объекта, Metashape строит ортофотофасад, а YOLO находит трещины. Backend – FastAPI, интерфейс – React.',
+      ru: 'Система, созданная при поддержке ГК\u00A0«Геоскан»: дрон собирает фотографии объекта, Metashape строит ортофотофасад, а YOLO находит трещины. Backend на FastAPI, интерфейс на React.',
       en: 'Built with support from Geoscan Group: a drone photographs the site, Metashape builds an orthophoto facade, and YOLO finds cracks. The backend is FastAPI; the interface is React.'
     },
-    'project.yasnoAria': { ru: 'Ясно на GitHub', en: 'Yasno on GitHub' },
     'project.yasnoAlt': {
       ru: 'Лендинг образовательной платформы Ясно с AI-ментором',
       en: 'Landing page of the Yasno learning platform with an AI mentor'
@@ -166,7 +165,7 @@
       en: 'A platform for rapid prototyping of embedded and IoT devices: a custom module, a code editor, a scripting language, and a set of built-in libraries.'
     },
     'projects.more': {
-      ru: 'Больше desktop-, web-, embedded- и робототехнических проектов – в профиле GitHub.',
+      ru: 'Больше desktop-, web-, embedded- и робототехнических проектов в профиле GitHub.',
       en: 'More desktop, web, embedded, and robotics projects are in the GitHub profile.'
     },
     'projects.allCta': { ru: 'Все репозитории', en: 'All repositories' },
@@ -194,7 +193,7 @@
     },
     'research.vsVenue': { ru: 'Конференция AtomFuture', en: 'AtomFuture conference' },
     'research.vsText': {
-      ru: 'Модель для выбора площадки и конфигурации атомной станции малой мощности на Дальнем Севере и Дальнем Востоке, когда часть исходных данных неизвестна. Соавтор – С.\u00a0А.\u00a0Коршунов.',
+      ru: 'Модель для выбора площадки и конфигурации атомной станции малой мощности на Дальнем Севере и Дальнем Востоке, когда часть исходных данных неизвестна. Соавтор: С.\u00a0А.\u00a0Коршунов.',
       en: 'A model for choosing the site and configuration of a small modular nuclear plant in Russia\u2019s Far North and Far East when part of the input data is missing. Co-author: S.\u00a0A.\u00a0Korshunov.'
     },
     'research.vsResult': {
@@ -239,7 +238,7 @@
     'ach.hse': { ru: 'Кейс-чемпионат «Ключ» НИУ ВШЭ', en: '“Klyuch” case championship, HSE University' },
     'ach.kapcha': { ru: 'Кейс-чемпионат «Капча»', en: '“Kapcha” case championship' },
     'work.rail': { ru: 'Как я работаю', en: 'How I work' },
-    'work.title': { ru: 'От задачи до прототипа.', en: 'From brief to prototype.' },
+    'work.title': { ru: 'От задачи до прототипа', en: 'From brief to prototype' },
     'work.aTitle': { ru: 'Анализ', en: 'Analysis' },
     'work.aText': {
       ru: 'Разбираюсь в задаче, ограничениях и реальном сценарии использования.',
@@ -266,7 +265,7 @@
       en: 'The main project I founded'
     },
     'about.p1': {
-      ru: 'FrogeeSoft – <strong>мой основной проект, я его основатель</strong>. В его рамках я создаю инструменты для разработчиков, проектирую электронные устройства, собираю робототехнические системы и проверяю идеи на инженерных соревнованиях и хакатонах.',
+      ru: 'FrogeeSoft, <strong>мой основной проект, я его основатель</strong>. В его рамках я создаю инструменты для разработчиков, проектирую электронные устройства, собираю робототехнические системы и проверяю идеи на инженерных соревнованиях и хакатонах.',
       en: 'FrogeeSoft is <strong>my main project, and I am its founder</strong>. I use it to build developer tools, design electronics, assemble robotic systems, and test ideas at engineering contests and hackathons.'
     },
     'about.p2': {
@@ -281,7 +280,7 @@
     'about.platform': { ru: 'Платформа', en: 'Platform' },
     'about.site': { ru: 'Сайт', en: 'Website' },
     'contact.rail': { ru: 'Контакты', en: 'Contact' },
-    'contact.title': { ru: 'Давайте <em>обсудим.</em>', en: 'Let\u2019s <em>talk.</em>' },
+    'contact.title': { ru: 'Давайте <em>обсудим</em>', en: 'Let\u2019s <em>talk</em>' },
     'contact.text': {
       ru: 'Есть интересная задача? Открыт к стажировке, первой работе, соревнованиям и совместной разработке технологических продуктов.',
       en: 'Have a problem worth solving? I\u2019m open to internships, a first role, competitions, and building technology products together.'
@@ -375,7 +374,7 @@
 
   const fallbackRepos = {
     Geoscan_MOPS: [5, 1], FrogeeCore: [13, 1], LogicCircuitSimulator: [7, 1],
-    FgSNotes: [7, 0], 'ecoCheck-library': [5, 0], 'yasno-service': [0, 0],
+    FgSNotes: [7, 0], 'ecoCheck-library': [5, 0],
     FgSdrones: [4, 3], MarketLog: [3, 0], 'Warehouse-delivery-robot': [2, 0]
   };
 

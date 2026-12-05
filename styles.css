@@ -674,6 +674,8 @@ h2 em {
   justify-content: space-between;
   align-items: center;
   gap: var(--space-4) var(--space-16);
+  /* Keeps media aligned across a row, even when a card has no meta line. */
+  min-height: calc(var(--fs-small) * 1.55);
   color: var(--muted);
   font-size: var(--fs-micro);
 }
