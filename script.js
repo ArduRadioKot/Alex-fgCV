@@ -82,6 +82,15 @@
       ru: 'Сервис поиска повреждений и проекты автоматизации: обработка аэрофотосъёмки, детекция дефектов, разработка систем управления и прототипирование инженерных решений.',
       en: 'A damage-detection service and automation projects: aerial imagery processing, defect detection, control systems, and prototypes of engineering solutions.'
     },
+    'org.rosatom': { ru: 'Летняя школа Росатома', en: 'Rosatom Summer School' },
+    'exp.rosatomTitle': {
+      ru: 'LMS Проектной школы науки и технологий',
+      en: 'LMS for the Project School of Science and Technology'
+    },
+    'exp.rosatomText': {
+      ru: 'Разработка учебной платформы для подготовки к конкурсу «Реактор»: уроки, задания и этапы отбора участников.',
+      en: 'Development of a learning platform for the Reactor competition, with lessons, assignments, and participant selection stages.'
+    },
     'projects.rail': { ru: 'Избранные проекты', en: 'Selected work' },
     'projects.title': { ru: 'Личные и рабочие проекты', en: 'Personal and client projects' },
     'project.topologyDemo': {
@@ -120,6 +129,19 @@
       ru: 'AI-наставник для подготовки к ОГЭ и ЕГЭ: помогает разбирать учебные темы, строить план занятий и получать понятные объяснения.',
       en: 'An AI tutor for the OGE and EGE exams: it helps break down topics, build a study plan, and get clear explanations.'
     },
+    'project.rosatomLmsAlt': {
+      ru: 'Главная страница LMS Проектной школы науки и технологий Росатома',
+      en: 'Homepage of the Rosatom Project School of Science and Technology LMS'
+    },
+    'project.rosatomLmsTitle': {
+      ru: 'LMS для летней школы Росатома',
+      en: 'LMS for Rosatom Summer School'
+    },
+    'project.rosatomLmsText': {
+      ru: 'Учебная платформа Проектной школы науки и технологий: подготовка к конкурсу «Реактор», уроки, задания и этапы отбора.',
+      en: 'A learning platform for the Project School of Science and Technology: preparation for the Reactor competition, with lessons, assignments, and selection stages.'
+    },
+    'project.education': { ru: 'Образование', en: 'Education' },
     'project.warehouseAria': {
       ru: 'Warehouse Delivery Robot на GitHub',
       en: 'Warehouse Delivery Robot on GitHub'

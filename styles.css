@@ -2049,7 +2049,7 @@ html[lang="en"] .noscript [lang="ru"] {
   color: var(--accent-soft);
   font-size: var(--fs-h4);
   font-weight: var(--fw-heavy);
-  white-space: nowrap;
+  white-space: normal;
   hyphens: none;
 }
 .experience-copy h3 {
